@@ -3,7 +3,7 @@
 #include <PubSubClient.h>
 #include <DHT.h>
 #include "config.h"
-
+// asd
 // Sensore DHT22 (temperatura + umidita') simulato in Wokwi
 #define DHT_PIN  15
 #define DHT_TYPE DHT22
